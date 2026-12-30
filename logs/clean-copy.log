@@ -1,0 +1,33 @@
+PASS balance_low_positive got=100 want=100
+PASS balance_high_negated got=-100 want=-100
+PASS balance_low_negative got=-50 want=-50
+PASS balance_high_positive_when_stored_negative got=50 want=50
+PASS balance_zero_both got=(0, 0) want=(0, 0)
+PASS quality_zero_par got=Fraction(1, 1) want=Fraction(1, 1)
+PASS quality_1e9_par got=Fraction(1, 1) want=Fraction(1, 1)
+PASS quality_half got=Fraction(1, 2) want=Fraction(1, 2)
+PASS quality_double got=Fraction(2, 1) want=Fraction(2, 1)
+PASS effective_par got=Fraction(100, 1) want=Fraction(100, 1)
+PASS effective_half got=Fraction(50, 1) want=Fraction(50, 1)
+PASS effective_double got=Fraction(200, 1) want=Fraction(200, 1)
+PASS effective_fraction got=Fraction(3, 2) want=Fraction(3, 2)
+PASS limit_at got=True want=True
+PASS limit_below got=True want=True
+PASS limit_above got=False want=False
+PASS limit_negative_balance got=True want=True
+PASS headroom_positive got=70 want=70
+PASS headroom_zero got=0 want=0
+PASS headroom_negative_over got=-20 want=-20
+PASS transferable_unfrozen got=80 want=80
+PASS transferable_low_frozen got=0 want=0
+PASS transferable_high_not_affected_by_low_freeze got=80 want=80
+PASS transferable_high_frozen got=0 want=0
+PASS transferable_deep_frozen_low got=0 want=0
+PASS transferable_negative_zero got=0 want=0
+PASS flag_low_freeze_value got=4194304 want=4194304
+PASS flag_high_freeze_value got=8388608 want=8388608
+PASS quality_in_out_combined got=Fraction(100, 1) want=Fraction(100, 1)
+PASS balance_sum_zero got=0 want=0
+cases=30 passed=30 failed=0
+results_sha256=8b41aafecbd5cf3970e03bbac304ca03bcc230ac1b74f895d8eb63ea30cb34ed
+HARNESS OK
